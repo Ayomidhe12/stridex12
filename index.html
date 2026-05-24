@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="STRIDEX — Premium Sportswear & Sneaker Store. Shop the latest Adidas, Nike, New Balance, Jordan, and Puma.">
+  <meta name="keywords" content="sneakers, sportswear, Nike, Adidas, Jordan, New Balance, Puma, running shoes">
+  <meta property="og:title" content="STRIDEX — Premium Sneaker Store">
+  <meta property="og:description" content="Shop world-class sneakers and sportswear. Premium brands, elite performance.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#080808">
+  <title>STRIDEX — Premium Sneaker & Sportswear Store</title>
+
+  <!-- Favicon inline SVG -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%23080808'/><text y='72' x='8' font-size='72' font-family='serif' fill='%23e8ff00'>S</text></svg>">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================================================
+     TOAST CONTAINER
+     ============================================================ -->
+<div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+<!-- ============================================================
+     NAVBAR
+     ============================================================ -->
+<header class="navbar" role="banner">
+  <div class="container">
+    <div class="nav-inner">
+
+      <!-- Logo -->
+      <a href="#" class="nav-logo" aria-label="STRIDEX Home">
+        STRIDE<span>X</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#" class="active">Home</a>
+        <a href="#categories">Shop</a>
+        <a href="#products">New Arrivals</a>
+        <a href="#flash-sale">Sale</a>
+        <a href="#footer">Contact</a>
+      </nav>
+
+      <!-- Search -->
+      <div class="nav-search" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input type="search" id="nav-search" placeholder="Search sneakers…" aria-label="Search products">
+      </div>
+
+      <!-- Actions -->
+      <div class="nav-actions">
+        <!-- Wishlist -->
+        <button class="btn-icon" aria-label="Wishlist">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+        </button>
+
+        <!-- Cart -->
+        <div class="cart-count">
+          <button class="btn-icon" onclick="openCart()" aria-label="Shopping cart">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <path d="M16 10a4 4 0 01-8 0"/>
+            </svg>
+          </button>
+          <span class="cart-badge" style="display:none">0</span>
+        </div>
+
+        <!-- User -->
+        <button class="btn-icon" aria-label="User account">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+        </button>
+
+        <!-- Hamburger (mobile) -->
+        <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Mobile Nav -->
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="#">Home</a>
+    <a href="#categories">Shop</a>
+    <a href="#products">New Arrivals</a>
+    <a href="#flash-sale">Sale 🔥</a>
+    <a href="#footer">Contact</a>
+  </nav>
+</header>
+
+<!-- ============================================================
+     HERO SECTION
+     ============================================================ -->
+<section class="hero" id="hero" aria-label="Hero">
+  <!-- Background effects -->
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+  <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <div class="container">
+      <div class="hero-inner">
+
+        <!-- Text -->
+        <div>
+          <span class="hero-tag" aria-label="New collection">2025 Collection Drop</span>
+
+          <h1 class="hero-headline">
+            <span>Do It</span>
+            <span class="line-accent">Now.</span>
+            <span class="line-stroke">Run On Air.</span>
+          </h1>
+
+          <p class="hero-sub">
+            Step into the future with elite-performance sneakers engineered for champions.
+            Shop the latest drops from Nike, Adidas, Jordan, and more.
+          </p>
+
+          <div class="hero-ctas">
+            <button class="btn btn-primary" onclick="scrollToProducts()">
+              Shop Collection
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </button>
+            <a href="#categories" class="btn btn-outline">Explore Categories</a>
+          </div>
+
+          <!-- Stats -->
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="hero-stat-num">500+</div>
+              <div class="hero-stat-label">Premium Styles</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num">50K+</div>
+              <div class="hero-stat-label">Happy Customers</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num">12+</div>
+              <div class="hero-stat-label">Top Brands</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual -->
+        <div class="hero-visual reveal-right">
+          <div class="hero-shoe-wrap">
+            <div class="hero-shoe-bg">
+              <img
+                class="hero-shoe-img"
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700&q=85"
+                alt="Featured Adidas Ultraboost 5"
+                loading="eager"
+              >
+            </div>
+
+            <!-- Floating badges -->
+            <div class="shoe-badge shoe-badge-price">
+              <div class="price">$189.95</div>
+              <div class="label">Starting From</div>
+            </div>
+            <div class="shoe-badge shoe-badge-name">
+              <div class="name">Ultraboost 5</div>
+              <div class="sub">Adidas · 2025</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="scroll-indicator" aria-hidden="true">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ============================================================
+     TICKER
+     ============================================================ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-item">Free Shipping Over $150</span>
+    <span class="ticker-item">New Arrivals Every Week</span>
+    <span class="ticker-item">Authentic Guaranteed</span>
+    <span class="ticker-item">Nike · Adidas · Jordan · Puma</span>
+    <span class="ticker-item">30-Day Returns</span>
+    <span class="ticker-item">Secure Checkout</span>
+    <span class="ticker-item">Limited Drops Available Now</span>
+    <span class="ticker-item">Members Get 15% Off</span>
+  </div>
+</div>
+
+<!-- ============================================================
+     BRANDS
+     ============================================================ -->
+<section class="brands-section" aria-label="Partner brands">
+  <div class="container">
+    <p class="brands-label">Trusted Brand Partners</p>
+    <div class="brands-row">
+      <span class="brand-logo">NIKE</span>
+      <span class="brand-logo">ADIDAS</span>
+      <span class="brand-logo">JORDAN</span>
+      <span class="brand-logo">PUMA</span>
+      <span class="brand-logo">NEW BALANCE</span>
+      <span class="brand-logo">REEBOK</span>
+      <span class="brand-logo">ASICS</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CATEGORIES
+     ============================================================ -->
+<section class="categories-section" id="categories" aria-label="Product categories">
+  <div class="container">
+
+    <div class="reveal">
+      <span class="section-label">Browse By Category</span>
+      <h2 class="section-title">Find Your<br><span class="text-accent">Perfect Fit</span></h2>
+    </div>
+
+    <div class="categories-grid">
+
+      <!-- Running -->
+      <div class="category-card reveal delay-1">
+        <div class="category-card-bg" style="background-image:url('https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&q=75')"></div>
+        <div class="category-card-overlay"></div>
+        <div class="category-card-content">
+          <div class="category-name">Running</div>
+          <div class="category-count">127 styles</div>
+        </div>
+        <div class="category-card-arrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Basketball -->
+      <div class="category-card reveal delay-2">
+        <div class="category-card-bg" style="background-image:url('https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=400&q=75')"></div>
+        <div class="category-card-overlay"></div>
+        <div class="category-card-content">
+          <div class="category-name">Basketball</div>
+          <div class="category-count">84 styles</div>
+        </div>
+        <div class="category-card-arrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Lifestyle -->
+      <div class="category-card reveal delay-3">
+        <div class="category-card-bg" style="background-image:url('https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=400&q=75')"></div>
+        <div class="category-card-overlay"></div>
+        <div class="category-card-content">
+          <div class="category-name">Lifestyle</div>
+          <div class="category-count">213 styles</div>
+        </div>
+        <div class="category-card-arrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Training -->
+      <div class="category-card reveal delay-4">
+        <div class="category-card-bg" style="background-image:url('https://images.unsplash.com/photo-1584735175097-31e5a8bc09b8?w=400&q=75')"></div>
+        <div class="category-card-overlay"></div>
+        <div class="category-card-content">
+          <div class="category-name">Training</div>
+          <div class="category-count">96 styles</div>
+        </div>
+        <div class="category-card-arrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Sportswear -->
+      <div class="category-card reveal delay-5">
+        <div class="category-card-bg" style="background-image:url('https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?w=400&q=75')"></div>
+        <div class="category-card-overlay"></div>
+        <div class="category-card-content">
+          <div class="category-name">Sportswear</div>
+          <div class="category-count">155 styles</div>
+        </div>
+        <div class="category-card-arrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Accessories -->
+      <div class="category-card reveal delay-6">
+        <div class="category-card-bg" style="background-image:url('https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400&q=75')"></div>
+        <div class="category-card-overlay"></div>
+        <div class="category-card-content">
+          <div class="category-name">Accessories</div>
+          <div class="category-count">68 styles</div>
+        </div>
+        <div class="category-card-arrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PROMO BANNER
+     ============================================================ -->
+<section class="promo-banner" aria-label="Featured collection">
+  <div class="promo-bg" aria-hidden="true"></div>
+  <div class="promo-grid-lines" aria-hidden="true"></div>
+
+  <div class="promo-content">
+    <div class="container">
+      <div class="promo-inner">
+
+        <div class="reveal-left">
+          <span class="promo-kicker">Limited Edition Drop</span>
+          <h2 class="promo-title">
+            AIR MAX<br>
+            <span style="color:var(--accent)">REIGN</span><br>
+            SUPREME
+          </h2>
+          <p class="promo-desc">
+            The most advanced Air Max technology ever engineered.
+            Dynamic Air units, Flyknit upper, and React foam midsole
+            combine for an unmatched ride.
+          </p>
+          <div style="display:flex;gap:16px;flex-wrap:wrap;">
+            <button class="btn btn-primary" onclick="openQuickView(2)">Shop Now — $165</button>
+            <a href="#products" class="btn btn-outline">View All</a>
+          </div>
+        </div>
+
+        <div class="promo-visual reveal-right">
+          <div class="promo-circle">
+            <img
+              class="promo-shoe"
+              src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500&q=85"
+              alt="Nike Air Max DN"
+              loading="lazy"
+            >
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FEATURED PRODUCTS
+     ============================================================ -->
+<section class="products-section" id="products" aria-label="Featured products">
+  <div class="container">
+
+    <div class="section-header">
+      <div class="reveal">
+        <span class="section-label">Latest Drops</span>
+        <h2 class="section-title">Featured<br><span class="text-accent">Products</span></h2>
+      </div>
+
+      <div class="filter-tabs reveal" role="tablist" aria-label="Product filters">
+        <button class="filter-tab active" data-filter="all" role="tab">All</button>
+        <button class="filter-tab" data-filter="running" role="tab">Running</button>
+        <button class="filter-tab" data-filter="lifestyle" role="tab">Lifestyle</button>
+        <button class="filter-tab" data-filter="basketball" role="tab">Basketball</button>
+      </div>
+    </div>
+
+    <div class="products-grid" id="products-grid" role="list" aria-label="Product listings">
+      <!-- Injected by JS -->
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     FLASH SALE
+     ============================================================ -->
+<section class="flash-sale" id="flash-sale" aria-label="Flash sale">
+  <div class="container">
+    <div class="flex justify-between items-center flex-wrap gap-lg">
+
+      <div class="reveal">
+        <span class="section-label">⚡ Flash Sale</span>
+        <h2 class="section-title">Limited<br><span class="text-accent">Time Only</span></h2>
+        <p class="section-subtitle">Unbeatable prices for a limited window. Don't sleep on these deals.</p>
+
+        <!-- Countdown -->
+        <div class="countdown-wrap" aria-label="Countdown timer">
+          <div class="countdown-block">
+            <div class="countdown-num" id="countdown-h">05</div>
+            <div class="countdown-label">Hours</div>
+          </div>
+          <span class="countdown-sep" aria-hidden="true">:</span>
+          <div class="countdown-block">
+            <div class="countdown-num" id="countdown-m">47</div>
+            <div class="countdown-label">Minutes</div>
+          </div>
+          <span class="countdown-sep" aria-hidden="true">:</span>
+          <div class="countdown-block">
+            <div class="countdown-num" id="countdown-s">23</div>
+            <div class="countdown-label">Seconds</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flash sale products mini grid -->
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:480px;width:100%" class="reveal">
+        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-md);padding:16px;cursor:pointer;transition:border-color .3s" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border)'" onclick="openQuickView(3)">
+          <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=300&q=75" alt="New Balance 990v6" style="width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;margin-bottom:10px">
+          <div style="font-family:var(--font-cond);font-weight:700;font-size:.85rem">NB 990v6</div>
+          <div style="color:var(--accent);font-family:var(--font-cond);font-weight:700">$199.95 <span style="color:var(--text-muted);text-decoration:line-through;font-size:.8rem">$230</span></div>
+        </div>
+        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-md);padding:16px;cursor:pointer;transition:border-color .3s" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border)'" onclick="openQuickView(5)">
+          <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=300&q=75" alt="Nike Pegasus 41" style="width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;margin-bottom:10px">
+          <div style="font-family:var(--font-cond);font-weight:700;font-size:.85rem">Pegasus 41</div>
+          <div style="color:var(--accent);font-family:var(--font-cond);font-weight:700">$130.00 <span style="color:var(--text-muted);text-decoration:line-through;font-size:.8rem">$145</span></div>
+        </div>
+        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-md);padding:16px;cursor:pointer;transition:border-color .3s" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border)'" onclick="openQuickView(7)">
+          <img src="https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?w=300&q=75" alt="Adizero Boston" style="width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;margin-bottom:10px">
+          <div style="font-family:var(--font-cond);font-weight:700;font-size:.85rem">Adizero Boston</div>
+          <div style="color:var(--accent);font-family:var(--font-cond);font-weight:700">$139.95 <span style="color:var(--text-muted);text-decoration:line-through;font-size:.8rem">$160</span></div>
+        </div>
+        <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-md);padding:16px;cursor:pointer;transition:border-color .3s;background:linear-gradient(135deg,rgba(232,255,0,.05),transparent)" onclick="scrollToProducts()">
+          <div style="width:100%;aspect-ratio:1;border-radius:8px;margin-bottom:10px;background:var(--accent-dim);border:1px dashed rgba(232,255,0,.2);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:2rem;color:var(--accent)">+</div>
+          <div style="font-family:var(--font-cond);font-weight:700;font-size:.85rem;color:var(--accent)">See All Deals</div>
+          <div style="font-size:.75rem;color:var(--text-muted)">50+ on sale</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TESTIMONIALS
+     ============================================================ -->
+<section class="testimonials" aria-label="Customer testimonials">
+  <div class="container">
+    <div class="reveal" style="text-align:center;margin-bottom:0">
+      <span class="section-label">Real Reviews</span>
+      <h2 class="section-title">What Our<br><span class="text-accent">Customers Say</span></h2>
+    </div>
+
+    <div class="testimonials-grid">
+
+      <article class="testimonial-card reveal delay-1">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">
+          "Ordered the Ultraboost 5 on a Tuesday, had them on my feet by Thursday.
+          The fit is insane — like running on clouds. STRIDEX is my go-to from now on."
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">J</div>
+          <div>
+            <div class="testimonial-name">James O.</div>
+            <div class="testimonial-handle">Lagos, Nigeria</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card reveal delay-2">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">
+          "Got the Jordan 1 Retro High. 100% authentic, perfect condition, lightning-fast delivery.
+          This site is the real deal. The packaging alone impressed me."
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">A</div>
+          <div>
+            <div class="testimonial-name">Amira K.</div>
+            <div class="testimonial-handle">Nairobi, Kenya</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card reveal delay-3">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">
+          "The website is so clean — it's even nicer than Nike's own store.
+          Found my size easily, checkout was smooth, and the Air Max DNs are 🔥."
+        </p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">M</div>
+          <div>
+            <div class="testimonial-name">Marcus D.</div>
+            <div class="testimonial-handle">Accra, Ghana</div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     NEWSLETTER
+     ============================================================ -->
+<section class="newsletter" aria-label="Newsletter signup">
+  <div class="container">
+    <div class="newsletter-inner">
+
+      <div class="reveal">
+        <span class="section-label">Stay Ahead</span>
+        <h2 class="section-title" style="font-size:clamp(2rem,4vw,3.5rem)">
+          Get Early<br><span class="text-accent">Drop Access</span>
+        </h2>
+        <p class="section-subtitle">Join 50,000+ sneakerheads. Be the first to shop new releases, exclusive deals, and member-only drops.</p>
+      </div>
+
+      <form class="newsletter-form reveal delay-2" id="newsletter-form" novalidate>
+        <input
+          type="email"
+          class="newsletter-input"
+          id="newsletter-email"
+          placeholder="Enter your email…"
+          aria-label="Email address"
+          required
+        >
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="footer" id="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand -->
+      <div>
+        <div class="footer-logo">STRIDE<span>X</span></div>
+        <p class="footer-desc">
+          The premium destination for elite sneakers and sportswear.
+          Authentic products, global delivery, world-class service.
+        </p>
+        <div class="social-links" aria-label="Social media">
+          <a href="#" class="social-link" aria-label="Instagram">IG</a>
+          <a href="#" class="social-link" aria-label="Twitter / X">X</a>
+          <a href="#" class="social-link" aria-label="TikTok">TT</a>
+          <a href="#" class="social-link" aria-label="YouTube">YT</a>
+          <a href="#" class="social-link" aria-label="Facebook">FB</a>
+        </div>
+      </div>
+
+      <!-- Shop -->
+      <div>
+        <h3 class="footer-col-title">Shop</h3>
+        <ul class="footer-links">
+          <li><a href="#products">New Arrivals</a></li>
+          <li><a href="#categories">Running Shoes</a></li>
+          <li><a href="#categories">Basketball</a></li>
+          <li><a href="#categories">Lifestyle</a></li>
+          <li><a href="#flash-sale">Sale</a></li>
+          <li><a href="#">Limited Editions</a></li>
+        </ul>
+      </div>
+
+      <!-- Support -->
+      <div>
+        <h3 class="footer-col-title">Support</h3>
+        <ul class="footer-links">
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">Order Tracking</a></li>
+          <li><a href="#">Returns & Exchanges</a></li>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Company -->
+      <div>
+        <h3 class="footer-col-title">Company</h3>
+        <ul class="footer-links">
+          <li><a href="#">About STRIDEX</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Affiliates</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Store Locator</a></li>
+        </ul>
+
+        <div style="margin-top:28px">
+          <h3 class="footer-col-title">Payment Methods</h3>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+            <span style="background:#1a1a1a;border:1px solid #2a2a2a;border-radius:4px;padding:4px 10px;font-size:.7rem;font-family:var(--font-cond);font-weight:700;color:var(--text-muted)">VISA</span>
+            <span style="background:#1a1a1a;border:1px solid #2a2a2a;border-radius:4px;padding:4px 10px;font-size:.7rem;font-family:var(--font-cond);font-weight:700;color:var(--text-muted)">MASTERCARD</span>
+            <span style="background:#1a1a1a;border:1px solid #2a2a2a;border-radius:4px;padding:4px 10px;font-size:.7rem;font-family:var(--font-cond);font-weight:700;color:var(--text-muted)">STRIPE</span>
+            <span style="background:#1a1a1a;border:1px solid #2a2a2a;border-radius:4px;padding:4px 10px;font-size:.7rem;font-family:var(--font-cond);font-weight:700;color:var(--text-muted)">PAYSTACK</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 STRIDEX Inc. All rights reserved. Built for champions.</p>
+      <nav class="footer-policies" aria-label="Legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </nav>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ============================================================
+     CART SIDEBAR
+     ============================================================ -->
+<div class="cart-overlay" id="cart-overlay" role="dialog" aria-modal="true" aria-label="Shopping cart"></div>
+<aside class="cart-sidebar" id="cart-sidebar" aria-label="Cart sidebar">
+  <div class="cart-header">
+    <h2 class="cart-title">
+      Shopping Cart
+      <span style="color:var(--text-muted);font-size:.75rem;font-family:var(--font-body);font-weight:400;text-transform:none;letter-spacing:0"> · <span id="cart-count-text">0 items</span></span>
+    </h2>
+    <button class="cart-close" id="cart-close-btn" aria-label="Close cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+  </div>
+
+  <div class="cart-items" id="cart-items-wrap">
+    <div class="cart-empty">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <path d="M16 10a4 4 0 01-8 0"/>
+      </svg>
+      <p>Your cart is empty</p>
+    </div>
+  </div>
+
+  <div class="cart-footer">
+    <div class="cart-subtotal">
+      <span class="cart-subtotal-label">Subtotal</span>
+      <span class="cart-subtotal-price" id="cart-subtotal-price">$0.00</span>
+    </div>
+    <p style="font-size:.75rem;color:var(--text-muted);margin-bottom:16px">Shipping & taxes calculated at checkout.</p>
+    <button class="btn btn-primary btn-checkout" onclick="proceedToCheckout()">
+      Secure Checkout
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+      </svg>
+    </button>
+  </div>
+</aside>
+
+<!-- ============================================================
+     QUICK VIEW MODAL
+     ============================================================ -->
+<div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-label="Product quick view">
+  <div class="modal" role="document">
+    <button class="modal-close" id="modal-close-btn" aria-label="Close quick view">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+
+    <div class="modal-body" id="quick-view-modal">
+      <!-- Image -->
+      <div class="modal-img-wrap">
+        <img class="modal-img" src="" alt="Product image" loading="lazy">
+      </div>
+
+      <!-- Details -->
+      <div class="modal-details">
+        <p class="modal-brand"></p>
+        <h2 class="modal-name"></h2>
+
+        <div class="modal-price-wrap">
+          <span class="modal-price"></span>
+          <span class="modal-price-old"></span>
+        </div>
+
+        <p class="modal-rating" style="color:var(--accent);margin-bottom:16px;font-family:var(--font-cond);font-size:.85rem"></p>
+        <p class="modal-desc" style="color:var(--text-secondary);font-weight:300;line-height:1.7;margin-bottom:24px;font-size:.9rem"></p>
+
+        <!-- Size picker -->
+        <p class="size-label">Select Size (US)</p>
+        <div class="size-grid"></div>
+
+        <!-- Actions -->
+        <div class="modal-actions">
+          <button class="btn btn-primary" onclick="addToCartFromModal()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <path d="M16 10a4 4 0 01-8 0"/>
+            </svg>
+            Add to Cart
+          </button>
+          <button class="btn btn-outline btn-icon" style="width:52px;height:52px;border-radius:var(--radius-sm)" aria-label="Add to wishlist">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </button>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:8px;margin-top:16px;padding-top:16px;border-top:1px solid var(--border)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          <span style="font-size:.75rem;color:var(--text-muted);font-family:var(--font-cond);letter-spacing:.08em">FREE SHIPPING OVER $150 · 30-DAY RETURNS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     SCRIPT
+     ============================================================ -->
+<script src="main.js"></script>
+</body>
+</html>
